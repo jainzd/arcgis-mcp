@@ -20,7 +20,7 @@ The server exposes operations for projects, maps, layers, selections, symbology,
 ## Requirements
 
 - Windows.
-- ArcGIS Pro 3.7.
+- ArcGIS Pro 3.7 (also tested and working with ArcGIS Pro 3.8.1).
 - ArcGIS Pro SDK for .NET with the local ArcGIS Pro SDK assemblies installed.
 - .NET 10 SDK.
 - Python 3.10 or higher.

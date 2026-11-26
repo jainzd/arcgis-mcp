@@ -104,7 +104,7 @@ namespace ArcGisMcpAddin.Commands
 
         public static async Task<object> ApplySymbologyFromLayerAsync(string targetLayer, string symbologyLayer)
         {
-            var valueArray = Geoprocessing.MakeValueArray(targetLayer, symbologyLayer);
+            var valueArray = await GpParameterResolver.ResolveAsync(targetLayer, symbologyLayer);
             IGPResult result = await Geoprocessing.ExecuteToolAsync(
                 "ApplySymbologyFromLayer_management",
                 valueArray,
